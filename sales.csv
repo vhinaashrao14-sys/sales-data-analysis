@@ -1,0 +1,185 @@
+sale_id,date,product,category,region,quantity,unit_price
+S0001,2026-01-04,Notebook,Stationery,South,3,8.5
+S0002,2026-01-29,Pen Set,Stationery,Central,6,12
+S0003,2026-03-28,Notebook,Stationery,South,5,8.5
+S0004,2026-03-17,Notebook,Stationery,North,1,8.5
+S0005,2026-01-12,Notebook,Stationery,Central,2,8.5
+S0006,2026-03-13,Notebook,Stationery,,6,8.5
+S0007,2026-01-29,Bottle,Home,North,5,25
+S0008,2026-01-01,Desk Lamp,Home,Central,6,45
+S0009,2026-02-13,  Notebook  ,Stationery,North,2,8.5
+S0010,2026-02-13,Pen Set,Stationery,Central,1,12
+S0011,2026-01-13,Bottle,Home,North,3,25
+S0012,2026-01-06,Desk Lamp,Home,South,4,45
+S0013,2026-02-18,Notebook,Stationery,Central,5,8.5
+S0014,2026-03-22,Desk Lamp,Home,South,3,45
+S0015,2026-01-09,Pen Set,Stationery,Central,6,12
+S0016,2026-02-07,Pen Set,Stationery,Central,2,12
+S0017,2026-02-18,Notebook,Stationery,North,4,8.5
+S0018,2026-01-21,Desk Lamp,Home,North,3,45
+S0019,2026-03-27,Pen Set,Stationery,North,6,12
+S0020,2026-03-19,Notebook,Stationery,South,2,8.5
+S0021,2026-01-21,Pen Set,Stationery,North,4,12
+S0022,2026-03-23,Desk Lamp,Home,South,5,45
+S0023,2026-03-29,Pen Set,Stationery,North,1,12
+S0024,2026-01-05,Pen Set,Stationery,North,4,12
+S0025,2026-01-09,Desk Lamp,Home,Central,5,45
+S0026,2026-01-28,Desk Lamp,Home,South,4,45
+S0027,2026-03-24,Bottle,Home,North,2,25
+S0028,2026-01-18,Desk Lamp,Home,Central,6,45
+S0029,2026-03-16,Desk Lamp,Home,North,5,45
+S0030,2026-02-16,Bottle,Home,Central,2,25
+S0031,2026-01-12,Bottle,Home,Central,1,25
+S0032,2026-03-22,Pen Set,Stationery,Central,6,12
+S0033,2026-03-18,Bottle,Home,Central,4,25
+S0034,2026-03-18,Bottle,Home,North,5,25
+S0035,2026-03-12,Desk Lamp,Home,Central,6,45
+S0036,2026-03-29,Notebook,Stationery,South,3,8.5
+S0037,2026-01-15,Desk Lamp,Home,North,4,45
+S0038,2026-02-28,Pen Set,Stationery,Central,6,12
+S0039,2026-03-06,Desk Lamp,Home,Central,5,45
+S0040,2026-03-22,Notebook,Stationery,North,6,8.5
+S0041,2026-01-20,Pen Set,Stationery,North,2,12
+S0042,2026-03-18,Notebook,Stationery,North,4,8.5
+S0043,2026-01-15,Notebook,Stationery,North,3,8.5
+S0044,2026-01-08,Pen Set,Stationery,Central,5,12
+S0045,2026-01-11,Notebook,Stationery,South,4,8.5
+S0046,2026-03-10,Notebook,Stationery,Central,2,8.5
+S0047,2026-03-12,Bottle,Home,Central,3,25
+S0048,2026-01-28,Bottle,Home,South,6,25
+S0049,2026-02-09,Pen Set,Stationery,North,6,12
+S0050,2026-02-26,Desk Lamp,Home,South,4,45
+S0051,2026-02-01,Notebook,Stationery,Central,1,8.5
+S0052,2026-01-03,Desk Lamp,Home,South,5,45
+S0053,2026-03-17,Pen Set,Stationery,Central,1,12
+S0054,2026-03-22,Notebook,Stationery,Central,2,8.5
+S0055,2026-01-05,Notebook,Stationery,North,1,8.5
+S0056,2026-02-05,Pen Set,Stationery,South,4,12
+S0057,2026-03-11,Pen Set,Stationery,Central,6,12
+S0058,2026-02-01,Bottle,Home,North,4,25
+S0059,2026-01-13,Pen Set,Stationery,Central,6,12
+S0060,2026-02-15,Bottle,Home,North,4,25
+S0061,2026-01-07,Bottle,Home,South,6,25
+S0062,2026-01-08,Notebook,Stationery,North,6,8.5
+S0063,2026-01-14,Desk Lamp,Home,Central,2,45
+S0064,2026-03-10,Pen Set,Stationery,North,2,12
+S0065,2026-01-24,Bottle,Home,North,4,25
+S0066,2026-01-10,Pen Set,Stationery,North,5,12
+S0067,2026-01-07,Notebook,Stationery,South,5,8.5
+S0068,2026-01-12,Notebook,Stationery,Central,2,8.5
+S0069,2026-03-04,Bottle,Home,North,2,25
+S0070,2026-01-08,Bottle,Home,Central,4,25
+S0071,2026-02-19,Notebook,Stationery,North,4,8.5
+S0072,2026-02-24,Desk Lamp,Home,South,6,45
+S0073,2026-01-20,Bottle,Home,Central,3,25
+S0074,2026-01-08,Pen Set,Stationery,South,6,12
+S0075,2026-02-10,Notebook,Stationery,Central,1,8.5
+S0076,2026-03-06,Bottle,Home,South,2,25
+S0077,2026-03-07,Notebook,Stationery,Central,2,8.5
+S0078,2026-03-18,Notebook,Stationery,Central,6,8.5
+S0079,2026-02-21,Pen Set,Stationery,Central,5,12
+S0080,2026-03-16,Pen Set,Stationery,South,1,12
+S0081,2026-02-23,Notebook,Stationery,South,5,8.5
+S0082,2026-02-03,Desk Lamp,Home,Central,6,45
+S0083,2026-01-31,Desk Lamp,Home,North,4,45
+S0084,2026-03-27,Pen Set,Stationery,South,3,12
+S0085,2026-02-10,Bottle,Home,Central,1,25
+S0086,2026-03-21,Bottle,Home,South,1,25
+S0087,2026-03-10,Notebook,Stationery,Central,5,8.5
+S0088,2026-01-17,Desk Lamp,Home,North,1,45
+S0089,2026-02-17,Pen Set,Stationery,North,2,12
+S0090,2026-03-11,Bottle,Home,South,3,25
+S0091,2026-03-27,Notebook,Stationery,South,3,8.5
+S0092,2026-01-18,Notebook,Stationery,North,1,8.5
+S0093,2026-03-12,Notebook,Stationery,Central,3,8.5
+S0094,2026-03-19,Desk Lamp,Home,Central,6,45
+S0095,2026-01-27,Desk Lamp,Home,South,6,45
+S0096,2026-03-06,Desk Lamp,Home,North,3,45
+S0097,2026-01-12,Notebook,Stationery,South,4,8.5
+S0098,2026-01-06,Desk Lamp,Home,Central,3,45
+S0099,2026-03-23,Pen Set,Stationery,North,2,12
+S0100,2026-03-12,Bottle,Home,South,4,25
+S0101,2026-01-15,Notebook,Stationery,Central,6,8.5
+S0102,2026-03-11,Pen Set,Stationery,Central,3,12
+S0103,2026-02-25,Pen Set,Stationery,Central,1,12
+S0104,2026-02-16,Desk Lamp,Home,Central,3,45
+S0105,2026-03-29,Pen Set,Stationery,Central,6,12
+S0106,2026-02-15,Notebook,Stationery,South,4,8.5
+S0107,2026-01-31,Pen Set,Stationery,Central,2,12
+S0108,2026-01-04,Bottle,Home,Central,6,25
+S0109,2026-02-22,Desk Lamp,Home,South,6,45
+S0110,2026-02-04,Pen Set,Stationery,Central,6,12
+S0111,2026-02-18,Notebook,Stationery,Central,4,8.5
+S0112,2026-01-26,Pen Set,Stationery,North,3,12
+S0113,2026-01-30,Desk Lamp,Home,Central,1,45
+S0114,2026-02-21,Pen Set,Stationery,North,3,12
+S0115,2026-02-05,Notebook,Stationery,North,6,8.5
+S0116,2026-03-28,Bottle,Home,South,3,25
+S0117,2026-01-15,Notebook,Stationery,North,2,8.5
+S0118,2026-01-05,Desk Lamp,Home,Central,5,45
+S0119,2026-02-14,Bottle,Home,South,3,25
+S0120,2026-03-19,Bottle,Home,South,1,25
+S0121,2026-03-15,Bottle,Home,Central,3,25
+S0122,2026-02-25,Notebook,Stationery,Central,5,8.5
+S0123,2026-02-16,Pen Set,Stationery,North,1,12
+S0124,2026-03-21,Desk Lamp,Home,North,6,45
+S0125,2026-02-08,Notebook,Stationery,South,3,8.5
+S0126,2026-02-11,Bottle,Home,North,6,25
+S0127,2026-03-12,Desk Lamp,Home,Central,2,45
+S0128,2026-03-27,Bottle,Home,North,6,25
+S0129,2026-03-20,Pen Set,Stationery,South,3,12
+S0130,2026-03-12,Bottle,Home,Central,3,25
+S0131,2026-01-27,Desk Lamp,Home,North,5,45
+S0132,2026-03-01,Desk Lamp,Home,North,4,45
+S0133,2026-03-07,Pen Set,Stationery,North,6,12
+S0134,2026-03-26,Pen Set,Stationery,Central,3,12
+S0135,2026-01-12,Desk Lamp,Home,Central,6,45
+S0136,2026-01-29,Desk Lamp,Home,Central,2,45
+S0137,2026-01-06,Notebook,Stationery,Central,4,8.5
+S0138,2026-02-28,Notebook,Stationery,North,6,8.5
+S0139,2026-03-31,Pen Set,Stationery,North,4,12
+S0140,2026-02-01,Bottle,Home,Central,6,25
+S0141,2026-01-14,Notebook,Stationery,North,2,8.5
+S0142,2026-03-31,Pen Set,Stationery,South,4,12
+S0143,2026-03-13,Notebook,Stationery,Central,1,8.5
+S0144,2026-01-18,Bottle,Home,North,6,25
+S0145,2026-02-26,Desk Lamp,Home,South,6,45
+S0146,2026-03-12,Bottle,Home,North,2,25
+S0147,2026-02-27,Bottle,Home,North,2,25
+S0148,2026-03-08,Desk Lamp,Home,North,6,45
+S0149,2026-02-05,Pen Set,Stationery,North,1,12
+S0150,2026-01-31,Desk Lamp,Home,North,3,45
+S0151,2026-03-11,Desk Lamp,Home,Central,2,45
+S0152,2026-01-30,Pen Set,Stationery,North,6,12
+S0153,2026-01-28,Pen Set,Stationery,Central,4,12
+S0154,2026-02-12,Bottle,Home,South,4,25
+S0155,2026-01-08,Bottle,Home,Central,4,25
+S0156,2026-03-16,Bottle,Home,South,1,25
+S0157,2026-03-03,Bottle,Home,Central,3,25
+S0158,2026-02-19,Desk Lamp,Home,North,5,45
+S0159,2026-03-04,Pen Set,Stationery,Central,3,12
+S0160,2026-03-04,Bottle,Home,Central,4,25
+S0161,2026-03-27,Desk Lamp,Home,South,4,45
+S0162,2026-03-01,Pen Set,Stationery,Central,5,12
+S0163,2026-02-20,Notebook,Stationery,South,5,8.5
+S0164,2026-01-11,Notebook,Stationery,South,4,8.5
+S0165,2026-03-01,Pen Set,Stationery,Central,1,12
+S0166,2026-02-18,Desk Lamp,Home,North,2,45
+S0167,2026-02-11,Bottle,Home,North,4,25
+S0168,2026-02-23,Desk Lamp,Home,North,1,45
+S0169,2026-01-03,Bottle,Home,South,5,25
+S0170,2026-02-14,Notebook,Stationery,Central,6,8.5
+S0171,2026-03-25,Notebook,Stationery,Central,1,8.5
+S0172,2026-01-26,Pen Set,Stationery,Central,5,12
+S0173,2026-01-31,Pen Set,Stationery,Central,4,12
+S0174,2026-03-14,Notebook,Stationery,Central,4,8.5
+S0175,2026-02-17,Desk Lamp,Home,Central,5,45
+S0176,2026-01-21,Notebook,Stationery,North,1,8.5
+S0177,2026-02-09,Notebook,Stationery,South,6,8.5
+S0178,2026-02-20,Bottle,Home,South,2,25
+S0179,2026-03-17,Notebook,Stationery,South,6,8.5
+S0180,2026-01-14,Pen Set,Stationery,South,3,12
+S0001,2026-01-04,Notebook,Stationery,South,3,8.5
+BAD1,2026-02-30,Bottle,Home,North,2,25
+BAD2,2026-02-01,Bottle,Home,North,-2,25
+BAD3,2026-02-01,Bottle,Home,North,2,

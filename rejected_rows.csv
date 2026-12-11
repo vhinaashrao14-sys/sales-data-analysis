@@ -1,0 +1,4 @@
+sale_id,date,product,category,region,quantity,unit_price
+BAD1,,Bottle,Home,North,2,25.0
+BAD2,2026-02-01,Bottle,Home,North,-2,25.0
+BAD3,2026-02-01,Bottle,Home,North,2,

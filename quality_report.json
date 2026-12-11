@@ -1,0 +1,9 @@
+{
+  "input_rows": 184,
+  "exact_duplicates_removed": 1,
+  "invalid_rows_removed": 3,
+  "missing_regions_labelled_unknown": 1,
+  "clean_rows": 180,
+  "total_revenue_rm": 15116.5,
+  "units_sold": 673
+}
